@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editorial Insight | Premium Search</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-overlay"></div>
+
+    <main class="main-container">
+        <header class="hero-section">
+            <h1 class="logo">Editorial <span class="highlight">Insight</span></h1>
+            <p class="tagline">깊이 있는 사설, 다각적인 시선으로 탐구하다</p>
+        </header>
+
+        <section class="search-container">
+            <div class="search-type-selector">
+                <button class="filter-chip active" data-filter="all">
+                    <span class="material-icons">manage_search</span> 전체
+                </button>
+                <button class="filter-chip" data-filter="author">
+                    <span class="material-icons">person</span> 작성자
+                </button>
+                <button class="filter-chip" data-filter="background">
+                    <span class="material-icons">history_edu</span> 배경
+                </button>
+                <button class="filter-chip" data-filter="evidence">
+                    <span class="material-icons">fact_check</span> 근거
+                </button>
+                <button class="filter-chip" data-filter="fact">
+                    <span class="material-icons">article</span> 사실
+                </button>
+            </div>
+
+            <div class="search-input-wrapper">
+                <div class="input-group">
+                    <span class="material-icons search-icon">search</span>
+                    <input type="text" id="searchInput" placeholder="검색어를 입력하세요..." autocomplete="off">
+                </div>
+                <button id="searchBtn" class="search-button">검색</button>
+            </div>
+            
+            <div class="active-filter-display" id="activeFilterDisplay">
+                검색 기준: <strong>전체 텍스트</strong>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2026 Editorial Insight. All Rights Reserved.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
